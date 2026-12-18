@@ -3,7 +3,7 @@
 **Software Developer · Salesforce Certified Platform Developer I · Python & AI Automation**
 B.Tech CSE · Geethanjali Institute of Science & Technology, Nellore · Class of 2027
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=flat&logo=googlechrome&logoColor=white)](https://YOUR-PORTFOLIO-LINK)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=flat&logo=googlechrome&logoColor=white)](https://kneehakiran.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/neeha-kiran-kambala)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:neehakiran4@gmail.com)
 [![Trailblazer](https://img.shields.io/badge/Trailblazer-00A1E0?style=flat&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/s71jpa0i82yc58gtxo)
